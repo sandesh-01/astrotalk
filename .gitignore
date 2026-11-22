@@ -1,0 +1,48 @@
+# Xcode / SwiftPM
+.DS_Store
+*.xcuserstate
+.xcodeproj/project.xcworkspace/
+.xcodeproj/xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+*.xccheckout
+
+# Firebase / keys
+GoogleService-Info.plist
+*.pem
+*.key
+.env
+
+# Build outputs
+*.app
+*.ipa
+*.dSYM/
+
+# Swift
+*.swiftsnapshot
+
+# macOS
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+VolumeIcon.icns
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code coverage
+coverage/
+**/coverage/
